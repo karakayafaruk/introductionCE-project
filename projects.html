@@ -1,0 +1,97 @@
+
+<!doctype html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projeler — ÖFK</title>
+  <meta name="description" content="Ömer Faruk Karakaya'nın projeleri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header" aria-label="Site başlığı ve gezinme">
+    <div class="container header-wrap">
+      <a class="brand" href="index.html">ÖF<span class="accent">K</span></a>
+
+      <nav class="nav" aria-label="Ana menü">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Menüyü aç/kapat">☰</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projeler</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" aria-label="Tema değiştir">🌙</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <h1>Projeler</h1>
+
+        <div class="grid cards">
+          <!-- Kart 1 -->
+          <article class="card">
+            <h3>Basit To‑Do Uygulaması</h3>
+            <p>LocalStorage ile görev ekleme/silme, filtreleme ve tema desteği.</p>
+            <div class="tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+            </div>
+            <div class="actions">
+              <a class="btn small outline" href="#" target="_blank">Demo</a>
+              <a class="btn small" href="#" target="_blank">Kaynak</a>
+            </div>
+          </article>
+
+          <!-- Kart 2 -->
+          <article class="card">
+            <h3>Mini Blog</h3>
+            <p>JSON’dan içerik, kategori filtreleri ve mobil uyumlu tasarım.</p>
+            <div class="tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+            </div>
+            <div class="actions">
+              <a class="btn small outline" href="#" target="_blank">Demo</a>
+              <a class="btn small" href="#" target="_blank">Kaynak</a>
+            </div>
+          </article>
+
+          <!-- Kart 3 -->
+          <article class="card">
+            <h3>Hava Panosu</h3>
+            <p>API ile şehir arama, favoriler ve durum yönetimi. (Yakında)</p>
+            <div class="tags">
+              <span class="tag">JS</span><span class="tag">API</span>
+            </div>
+            <div class="actions">
+              <a class="btn small outline" href="#" target="_blank">Demo</a>
+              <a class="btn small" href="#" target="_blank">Kaynak</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Ömer Faruk Karakaya</p>
+      <ul class="social">
+        <li><a href="https://github.com/karakayafaruk" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://x.com/" target="_blank" rel="noopener">Twitter/X</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

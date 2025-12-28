@@ -1,0 +1,86 @@
+
+<!doctype html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ömer Faruk Karakaya — Portföy</title>
+  <meta name="description" content="Ömer Faruk Karakaya'nın kişisel portföy sitesi. Projeler, beceriler ve iletişim." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header" aria-label="Site başlığı ve gezinme">
+    <div class="container header-wrap">
+      <a class="brand" href="index.html">ÖF<span class="accent">K</span></a>
+
+      <nav class="nav" aria-label="Ana menü">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Menüyü aç/kapat">☰</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projeler</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" aria-label="Tema değiştir (aydınlık/koyu)">🌙</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Merhaba, ben <span class="accent">Ömer Faruk Karakaya</span></h1>
+          <p class="lead">
+            Bilgisayar Mühendisliği öğrencisi — web geliştirme ve makine öğrenmesi ile ilgileniyorum.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="projects.html">Projelerim</a>
+            <a class="btn outline" href="assets/CV.pdf" download>CV İndir</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="placeholder-card" aria-hidden="true">Profil görseli</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>Öne çıkan beceriler</h2>
+        <div class="chip-list">
+          <span class="chip">HTML5</span>
+          <span class="chip">CSS3 (Flex/Grid)</span>
+          <span class="chip">JavaScript (ES6+)</span>
+          <span class="chip">Responsive Tasarım</span>
+          <span class="chip">Git/GitHub</span>
+          <span class="chip">Temel ML</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Ömer Faruk Karakaya</p>
+      <ul class="social">
+        <li><a href="https://github.com/karakayafaruk" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://x.com/" target="_blank" rel="noopener">Twitter/X</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

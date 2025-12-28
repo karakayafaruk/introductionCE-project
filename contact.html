@@ -1,0 +1,76 @@
+
+<!doctype html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>İletişim — ÖFK</title>
+  <meta name="description" content="Ömer Faruk Karakaya ile iletişime geçin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header" aria-label="Site başlığı ve gezinme">
+    <div class="container header-wrap">
+      <a class="brand" href="index.html">ÖF<span class="accent">K</span></a>
+
+      <nav class="nav" aria-label="Ana menü">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Menüyü aç/kapat">☰</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projeler</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" aria-label="Tema değiştir">🌙</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section alt">
+      <div class="container">
+        <h1>İletişim</h1>
+        <p class="lead">Aşağıdaki formu doldurarak bana ulaşabilirsiniz.</p>
+
+        <form id="contactForm" class="form" novalidate>
+          <div class="form-row">
+            <label for="name">Ad Soyad</label>
+            <input id="name" name="name" type="text" required placeholder="Örn. Ömer Faruk Karakaya" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="form-row">
+            <label for="email">E‑posta</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="form-row">
+            <label for="message">Mesaj</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Merhaba..."></textarea>
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <button type="submit" class="btn primary">Gönder</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Ömer Faruk Karakaya</p>
+      <ul class="social">
+        <li><a href="https://github.com/karakayafaruk" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://x.com/" target="_blank" rel="noopener">Twitter/X</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
